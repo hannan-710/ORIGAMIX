@@ -1,0 +1,264 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(167, 37, 59, 0.432));
+}
+
+.navbar-expand-lg {
+    background-color: #C2185B;
+    color: #fff;
+    box-shadow: #820934 0px 0px 9px 4px;
+}
+
+.nav-link {
+    color: #ffffff;
+    font-size: 16px;
+    position: relative;
+    margin-left: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+@media (min-width: 992px) {
+    .nav-link {
+        margin-left: 40px;
+    }
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    background-color: #ff9900;
+    transition: width 0.4s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #ff9900;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    margin-top: 8px;
+    letter-spacing: 4px;
+    font-size: 22px ;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar-brand:hover {
+    color: #eaeaea;
+}
+
+.dropdown-item {
+
+    color: #C2185B;
+}
+
+
+.btn-login {
+    background-color: #ffffff;
+    color: #C2185B;
+    border-radius: 8px;
+    padding: 5px 90px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+@media (min-width: 992px) {
+    .btn-login {
+        position: absolute;
+        right: 15px;
+        padding: 5px 15px;
+
+
+    }
+}
+
+.btn-login:hover {
+    background-color: transparent;
+    color: white;
+    outline: 1px solid white;
+}
+
+h1{
+    color: rgb(87, 0, 0);
+    font-size: 50px;
+    margin-top: 20px;
+    font-family: cursive;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gallary{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+.gallary img{
+    flex-wrap: wrap;
+    width: 320px;
+    height: 300px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: solid 2px rgba(90, 0, 0, 0.541);
+    transition: 0.5s ease;
+}
+.gallary img:hover{
+    opacity: 0.7;
+   transform: scale(1.1);
+}
+
+
+.main-footer {
+    background-color: #C2185B;
+
+    color: #ffffff;
+    padding: 80px 0 30px 0;
+    font-family: sans-serif;
+}
+
+.logo-box {
+    background-color: #d48309;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+}
+
+.footer-desc {
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+
+.footer-heading {
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    height: 3px;
+    background-color: #ff9900;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff9900;
+    padding-left: 5px;
+}
+
+.social-icons span {
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    background-color: #ffffff;
+    color: #820934;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.social-icons span:hover {
+    background-color: #ff9900;
+    transform: scale(1.25);
+}
+
+.social-icons span i {
+    color: rgb(0, 0, 0);
+}
+
+.contact-support-btn {
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.contact-support-btn:hover {
+    background-color: #C2185B;
+    color: #ffffff;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.8rem;
+    color: #cacaca;
+}
+
+.legal-links a {
+    color: #666;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.heart {
+    color: #C2185B;
+}
+
+
+.chat-fab {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #C2185B;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 1000;
+}
+
+

@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Origamix | Our Services</title>
+    <link rel="icon" type="image/png" href="../IMAGES/log.png">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+\
+
+print
+<style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #c2185ce4;
+            color: white;
+            min-height: 100vh;
+            display: block;
+        }
+
+
+        .navbar {
+            background-color: #C2185B;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #FF9900 !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            color: white !important;
+            letter-spacing: 2px;
+        }
+
+        .btn-login {
+            background: white;
+            color: #C2185B;
+            font-weight: 600;
+            padding: 5px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+
+        main {
+            padding: 60px 0;
+        }
+
+        .container h2 {
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 40px;
+            margin-bottom: 50px;
+            font-weight: 800;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .cards {
+            width: 350px;
+            text-align: center;
+            background: #ffffff;
+            padding: 40px 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .cards:hover {
+            background: #FF9900;
+            transform: translateY(-12px);
+        }
+
+        .icon {
+            padding-bottom: 20px;
+            color: #C2185B;
+            transition: 0.3s;
+        }
+
+        .icon i {
+            font-size: 50px;
+        }
+
+        .title {
+            padding: 10px 0;
+            font-size: 22px;
+            font-weight: 700;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .cards p {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.6;
+            transition: 0.3s;
+        }
+
+        .cards:hover .title,
+        .cards:hover p,
+        .cards:hover .icon {
+            color: white;
+        }
+
+        .main-footer {
+            background-color: #C2185B;
+
+            color: #ffffff;
+            padding: 80px 0 30px 0;
+            font-family: sans-serif;
+        }
+
+        .logo-box {
+            background-color: #d48309;
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-weight: 800;
+            margin-right: 10px;
+        }
+
+        .logo-text {
+            font-weight: 800;
+            letter-spacing: 2px;
+            font-size: 1.5rem;
+        }
+
+        .footer-desc {
+            color: #a0a0a0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+
+        .footer-heading {
+            font-weight: 700;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 30px;
+            height: 3px;
+            background-color: #ff9900;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #ff9900;
+            padding-left: 5px;
+        }
+
+        .social-icons span {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background-color: #ffffff;
+            color: #820934;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 45px;
+            margin-right: 10px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+        }
+
+        .social-icons span:hover {
+            background-color: #ff9900;
+            transform: scale(1.25);
+        }
+
+        .social-icons span i {
+            color: rgb(0, 0, 0);
+        }
+
+        .contact-support-btn {
+            border-radius: 8px;
+            padding: 10px 25px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .contact-support-btn:hover {
+            background-color: #C2185B;
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.8rem;
+            color: #cacaca;
+        }
+
+        .legal-links a {
+            color: #666;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .heart {
+            color: #C2185B;
+        }
+
+
+        .chat-fab {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #C2185B;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+            z-index: 1000;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg py-3">
+            <div class="container-fluid">
+                <a class="navbar-brand ms-lg-5" href="index.html"><img src="../IMAGES/log.png" alt="logo"
+                        height="50px">ORIGAMIX</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav m-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="aboutus.html">About us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tutorials</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="animal.html">Animals</a></li>
+                                <li><a class="dropdown-item" href="bird.html">Flowers</a></li>
+                                <li><a class="dropdown-item" href="flower.html">Birds</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="gallary.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="servicepage.html">Service</a></li>
+                    </ul>
+                    <div class="me-lg-5">
+                        <a class="btn-login" href="Login.html">Log In</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>OUR SERVICES</h2>
+            <section class="services">
+                <div class="cards">
+                    <div class="contents">
+                        <div class="icon"><i class="fa fa-gear"></i></div>
+                        <div class="title">Custom Origami Designs</div>
+                        <p>Have an idea in mind? we turn it into paper. Whether it’s a specific shape, color, or
+                            meaning, we create custom origami pieces that are folded by hand.</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="contents">
+                        <div class="icon"><i class="fa fa-heart"></i></div>
+                        <div class="title">Event And Wedding Decor</div>
+                        <p>Origami adds a quiet kind of magic to events. From weddings to celebrations, I design paper
+                            décor that fits your theme and makes it personal.</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="contents">
+                        <div class="icon"><i class="fa fa-user"></i></div>
+                        <div class="title">Origami Workshops</div>
+                        <p>These workshops are relaxed, fun, and beginner-friendly. I guide you step by step, so you’ll
+                            walk away having made something you’re proud of.</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="contents">
+                        <div class="icon"><i class="fa fa-gift"></i></div>
+                        <div class="title">Origami Gifts</div>
+                        <p>Sometimes a small, handmade gift says more than anything expensive. Perfect for milestones,
+                            thank-yous, or “just because” moments.</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="contents">
+                        <div class="icon"><i class="fa fa-pencil"></i></div>
+                        <div class="title">Art Installations</div>
+                        <p>Large or conceptual origami pieces created for exhibitions, interiors, or public spaces —
+                            slow, detailed work meant to be experienced.</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="contents">
+                        <div class="icon"><i class="fa fa-laptop"></i></div>
+                        <div class="title">Online Classes</div>
+                        <p>Learn origami at your own pace, wherever you are. These online classes are simple, clear, and
+                            designed to help you enjoy the process.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-logo mb-4">
+                        <span class="logo-box">O</span><span class="logo-text">ORIGAMI</span>
+                    </div>
+                    <p class="footer-desc">Dedicated to preserving and promoting the ancient art of paper folding.</p>
+                    <div class="social-icons">
+                        <span><a href="https://share.google/XD0HUlwuBZHDuuYnE"><i
+                                    class="fab fa-facebook-f text-dark"></i></a></span>
+                        <span><a href="https://share.google/eRIwciMGtU7xQbd63"><i
+                                    class="fab fa-instagram text-dark"></i></a></span>
+                        <span><a href="https://share.google/swlYE6202n0jFDOUk"><i
+                                    class="fab fa-youtube text-dark"></i></a></span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Explore</h5><br>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallary.html">Gallery</a></li>
+                        <li><a href="aboutus.html">About us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="servicepage.html">Service</a></li>
+                        <li><a href="FAQs.html">FAQ"s</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Get in Touch</h5>
+                    <div class="contact-info text-light">
+                        <p><i class="bi bi-geo-alt-fill text-warning"></i> Karachi, Pakistan</p>
+                        <p><i class="bi bi-envelope-fill text-warning"></i> Origami@gmail.com</p>
+                        <p><i class="bi bi-telephone-fill text-warning"></i> +92 326 0031973</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center">
+                    <h5 class="footer-heading">Tutorials QR</h5>
+                    <div class="qr_code">
+                        <img src="../IMAGES/PAPER CRAFT (1).jpg" alt="YouTube QR" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom mt-5 text-center pt-3 border-top border-secondary">
+                <p>© 2026 Origami World | Made for Creative Minds.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

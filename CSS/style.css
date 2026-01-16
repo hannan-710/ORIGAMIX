@@ -1,0 +1,742 @@
+.body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #ffffff -50%, #ffffff 100%);
+    overflow-x: hidden;
+}
+
+.navbar-expand-lg {
+    background-color: #C2185B;
+    color: #fff;
+    box-shadow: #820934 0px 0px 9px 4px;
+}
+
+.nav-link {
+    color: #ffffff;
+    font-size: 16px;
+    position: relative;
+    margin-left: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+@media (min-width: 992px) {
+    .nav-link {
+        margin-left: 40px;
+    }
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    background-color: #ff9900;
+    transition: width 0.4s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #ff9900;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    margin-top: 8px;
+    letter-spacing: 4px;
+    font-size: 22px ;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar-brand:hover {
+    color: #eaeaea;
+}
+
+.dropdown-item {
+
+    color: #C2185B;
+}
+
+
+.btn-login {
+    background-color: #ffffff;
+    color: #C2185B;
+    border-radius: 8px;
+    padding: 5px 90px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+@media (min-width: 992px) {
+    .btn-login {
+        position: absolute;
+        right: 15px;
+        padding: 5px 15px;
+
+
+    }
+}
+
+.btn-login:hover {
+    background-color: transparent;
+    color: white;
+    outline: 1px solid white;
+}
+
+.banner_section {
+    padding: 60px 0;
+    background: linear-gradient(120deg, #fff 0%, #C2185B 100%);
+}
+
+.banner-tag {
+    background-color: #FCE4EC;
+    color: #C2185B;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+.banner-title {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #334e68;
+}
+
+
+@media (max-width: 768px) {
+    .banner-title {
+        font-size: 2.5rem;
+    }
+
+    .banner_section {
+        text-align: center;
+
+        padding: 40px 0;
+    }
+
+    .banner-desc {
+        margin: 20px auto;
+
+    }
+}
+
+.gradient-text {
+    background: linear-gradient(to right, #4A90E2, #D81B60);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.banner-desc {
+    color: #777;
+    max-width: 450px;
+    line-height: 1.6;
+}
+
+.btn-banner {
+    background-color: #C2185B;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(101, 1, 75, 0.3);
+    display: inline-block;
+}
+
+
+
+
+.project-bnr-img {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    border: 8px solid rgb(255, 255, 255);
+    transition: 0.7s ease-in-out;
+}
+
+
+.project-bnr-img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.card-img-wrapper img {
+    width: 250px;
+    height: 200px;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.icon {
+    background: #C2185B;
+    color: white;
+    width: 40px;
+    font-weight: 900;
+    height: 40px;
+    background-color: #C2185B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+}
+
+
+
+.project-card:hover .hover-overlay {
+    opacity: 1;
+}
+
+.section-title {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #C2185B;
+}
+
+.btn-view-steps {
+    background-color: #C2185B;
+    color: white;
+    font-weight: 60;
+    padding: 9px 0px;
+    border-radius: -1px;
+}
+
+.btn-view-steps:hover {
+    background-color: #ff00aa05;
+    color: #C2185B;
+    font-weight: bold;
+    border-top: 1PX solid #C2185B;
+}
+
+
+.project-card {
+    border-radius: 15px;
+    overflow: hidden;
+    /* padding: 10PX; */
+    transition: transform 0.3s;
+    background: white;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #C2185B;
+}
+
+.card-img-wrapper {
+    position: relative;
+    height: 220px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-title {
+    font-family: cursive;
+    font-weight: bolder;
+}
+
+.card-text {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+@media (max-width: 768px) {
+    .card-img-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.badge-difficulty {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+
+.hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #c2185cb9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+
+.stats-bg-section {
+    background-color: #C2185B;
+    padding: 80px 0;
+}
+
+
+.stat-box {
+    background-color: rgba(255, 255, 255, 0.1);
+
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+
+}
+
+
+.stat-box:hover {
+    transform: translateY(-5px);
+
+    background-color: rgba(255, 255, 255, 0.2);
+
+
+
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+
+.stat-number {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: block;
+    opacity: 0.9;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.newsletter-section {
+    background-color: #ffffff;
+    padding: 100px 0;
+}
+
+.newsletter-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1a2a3a;
+    padding-bottom: 30px;
+}
+
+.newsletter-desc {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    padding-bottom: 30px;
+    
+}
+
+.newsletter-form {
+    width: 100%;
+    max-width: 600px;
+    padding-bottom: 30px;
+
+}
+
+.newsletter-form input {
+    background-color: #333333;
+    padding-bottom: 30px;
+
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 25px;
+    font-size: 1rem;
+}
+
+.newsletter-form input::placeholder {
+    color: #999;
+}
+
+.btn-subscribe {
+    background-color: #C2185B;
+    color: white;
+    font-weight: 700;
+    padding: 15px 40px;
+    border-radius: 12px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-subscribe:hover {
+    background-color: #820934;
+    color: white;
+    transform: scale(1.05);
+}
+
+.newsletter-form {
+    width: 100%;
+    max-width: 600px;
+}
+
+@media (max-width: 576px) {
+    .newsletter-form form {
+        width: 100%;
+    }
+
+    .newsletter-form input {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+
+    .btn-subscribe {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .stat-number {
+        font-size: 1.8rem;
+    }
+
+    .stat-box {
+        padding: 20px 10px;
+    }
+}
+
+
+.main-footer {
+    background-color: #C2185B;
+
+    color: #ffffff;
+    padding: 80px 0 30px 0;
+    font-family: sans-serif;
+}
+
+.logo-box {
+    background-color: #d48309;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+}
+
+.footer-desc {
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+
+.footer-heading {
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    height: 3px;
+    background-color: #ff9900;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff9900;
+    padding-left: 5px;
+}
+
+.social-icons span {
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    background-color: #ffffff;
+    color: #820934;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.social-icons span:hover {
+    background-color: #ff9900;
+    transform: scale(1.25);
+}
+
+.social-icons span i {
+    color: rgb(0, 0, 0);
+}
+
+.contact-support-btn {
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.contact-support-btn:hover {
+    background-color: #C2185B;
+    color: #ffffff;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.8rem;
+    color: #cacaca;
+}
+
+.legal-links a {
+    color: #666;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.heart {
+    color: #C2185B;
+}
+
+
+.chat-fab {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #C2185B;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 1000;
+}
+
+:root {
+    --pink-color: #C2185B;
+}
+
+
+.modal-content {
+    border-radius: 25px;
+    overflow: hidden;
+    border: none;
+}
+
+.modal-img-crane {
+    background: url('../IMAGES/origami-crane.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-butterfly {
+    background: url('../IMAGES/easy-origami-butterfly-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-swan {
+    background: url('../IMAGES/easy-origami-swan-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-envelop {
+    background: url('../IMAGES/easy-origami-envelope-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+
+.modal-img-cat {
+    background: url('../IMAGES/easy-origami-cat-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-dragon {
+    background: url('../IMAGES/easy-origami-dragon-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-cat-face {
+    background: url('../IMAGES/easy-origami-cat-face.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-elephant {
+    background: url('../IMAGES/easy-origami-elephant.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-fox {
+    background: url('../IMAGES/easy-origami-fox-2.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-camel {
+    background: url('../IMAGES/origami-camel.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-turtle {
+    background: url('../IMAGES/easy-origami-turtle.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+.modal-img-styracosaurus {
+     background: url('../IMAGES/easy-origami-styracosaurus.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-dragon{
+     background: url('../IMAGES/easy-origami-dragon-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+
+
+.modal-img-lily{
+     background: url('../IMAGES/easy-origami-lily.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-leaf{
+     background: url('../IMAGES/easy-origami-leaf.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-rose{
+     background: url('../IMAGES/easy-origami-rose-1-1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-dragonfly{
+     background: url('../IMAGES/origami-dragonfly.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-tulip{
+     background: url('../IMAGEs/easy-origami-tulip.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-lotus{
+     background: url('../IMAGEs/easy-origami-lotus.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-red_rose{
+     background: url('../IMAGES/red.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+.modal-img-sunflower{
+     background: url('../IMAGES/sunflower.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;  
+}
+
+
+.modal-title {
+    color: var(--pink-color);
+    font-weight: 700;
+}
+
+.step-circle {
+    width: 35px;
+    height: 35px;
+    background-color: var(--pink-color);
+    color: rgb(255, 0, 0);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.btn-download {
+    background-color: var(--pink-color);
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+}
+
+.btn-download:hover {
+    background-color: #ad1457;
+    color: white;
+}
+
+
+
+

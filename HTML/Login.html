@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Origamix | Log In Your Account</title>
+    <link rel="icon" type="image/png" href="../IMAGES/log.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .login-heading {
+            text-align: center;
+            color: #C2185B;
+            font-size: 36px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .link {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 17px;
+            color: #FF9900;
+        }
+
+        .link a {
+            color: #C2185B;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link a:hover {
+            text-decoration: underline;
+        }
+
+        .bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        form {
+            color: #ffffff;
+            background: transparent;
+            width: 350px;
+            max-width: 50%;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgb(0, 0, 0);
+            z-index: 1;
+        }
+
+        label {
+            margin-top: 10px;
+            display: block;
+        }
+
+        input {
+            color: #ffffff;
+            width: 100%;
+            padding: 09px;
+            margin-bottom: 10px;
+            background: transparent;
+            border: 1px solid #FF9900;
+            border-radius: 5px;
+        }
+
+        .password-container {
+            position: relative;
+        }
+
+        .eye-icon {
+            color: #C2185B;
+            position: absolute;
+            right: -15px;
+            top: 43%;
+            transform: translateY(-50%);
+            cursor: pointer;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #C2185B;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        #mainmessage {
+            color: red;
+            font-size: 14px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <video autoplay muted loop class="bg-video">
+        <source src="../IMAGES/origami.video.mp4" type="video/mp4">
+    </video>
+
+    <form onsubmit="login(event)">
+        <h3 class="login-heading">Login</h3>
+
+        <div id="mainmessage"></div>
+
+        <label for="myemail">Email</label>
+        <input type="email" id="myemail" required>
+
+        <label for="password">Password</label>
+        <div class="password-container">
+            <input type="password" id="password" required>
+            <span class="eye-icon" onclick="togglePass('password',this)">
+                <i class="fa fa-eye"></i>
+            </span>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <div class="link">
+            Don’t have an account? <a href="signup.html">Sign up</a>
+        </div>
+
+    </form>
+
+
+
+    <script>
+
+        function togglePass(id, el) {
+            let input = document.getElementById(id);
+            let icon = el.querySelector("i");
+            if (input.type === "password") {
+                input.type = "text";
+                icon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                input.type = "password";
+                icon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+
+
+        function login(e) {
+            e.preventDefault();
+
+            let email = document.getElementById("myemail").value.trim().toLowerCase();
+            let password = document.getElementById("password").value.trim();
+            let main = document.getElementById("mainmessage");
+            main.textContent = "";
+            main.style.color = "red";
+
+            if (!email || !password) {
+                main.textContent = "Fill all fields!";
+                return;
+            }
+
+
+            let users = JSON.parse(localStorage.getItem("Safi_Form")) || [];
+
+
+            let user = users.find(u => u.email === email);
+
+            if (!user) {
+                main.textContent = "Email not registered!";
+                return;
+            } else if (user.password !== password) {
+                main.textContent = "Incorrect password!";
+                return;
+            } else {
+                sessionStorage.setItem("currentUser", JSON.stringify(user));
+                main.style.color = "green";
+                main.textContent = "Login Successful!";
+                setTimeout(() => { window.location.href = "dashboard.html"; }, 1000);
+            }
+        }
+    </script>
+
+</body>
+
+</html>

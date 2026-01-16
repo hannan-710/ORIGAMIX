@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Origamix | Frequently Asked Questions (FAQs) </title>
+  <link rel="icon" type="image/png" href="../IMAGES/log.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+
+  <style>
+    body {
+      background-color: #C2185B;
+      font-family: "Comic Sans MS", "Poppins", "cursive";
+    }
+
+    .navbar-expand-lg {
+      background-color: #C2185B;
+      color: #fff;
+      box-shadow: #820934 0px 0px 9px 4px;
+    }
+
+    .nav-link {
+      color: #ffffff !important;
+      font-size: 16px;
+      position: relative;
+      margin-left: 0;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    @media (min-width: 992px) {
+      .nav-link {
+        margin-left: 40px;
+      }
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      height: 2px;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      background-color: #ff9900;
+      transition: width 0.4s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-link:hover {
+      color: #ff9900 !important;
+    }
+
+    .navbar-brand {
+      color: #ffffff !important;
+      letter-spacing: 4px;
+      font-size: 22px;
+      font-weight: 700;
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    .dropdown-item {
+      color: #C2185B;
+    }
+
+    .btn-login {
+      background-color: #ffffff;
+      color: #C2185B;
+      border-radius: 8px;
+      padding: 5px 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    @media (min-width: 992px) {
+      .nav-btn {
+        position: absolute;
+        right: 15px;
+        top: 15px;
+      }
+    }
+
+    .btn-login:hover {
+      background-color: transparent;
+      color: white;
+      outline: 1px solid white;
+    }
+
+
+    .faq-title {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 30px;
+      color: #ffffff;
+    }
+
+
+    .accordion-item {
+      background: #f7f1e7;
+      border: none;
+      margin-bottom: 12px;
+      border-radius: 6px;
+    }
+
+
+    .accordion-button {
+      background: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      color: #222;
+      padding: 18px 20px;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background: #f7f1e7;
+      color: #000;
+      box-shadow: none;
+    }
+
+    .accordion-button:focus {
+      box-shadow: none;
+    }
+
+
+    .accordion-button::after {
+      background-size: 16px;
+    }
+
+    .accordion-body {
+      background: #ffa200;
+      padding: 20px;
+      font-size: 16px;
+      line-height: 1.6;
+      border-top: 1px solid #f7f1e7;
+    }
+
+    .main-footer {
+      background-color: #C2185B;
+
+      color: #ffffff;
+      padding: 80px 0 30px 0;
+      font-family: sans-serif;
+    }
+
+    .logo-box {
+      background-color: #d48309;
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-weight: 800;
+      margin-right: 10px;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 1.5rem;
+    }
+
+    .footer-desc {
+      color: #a0a0a0;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+
+    .footer-heading {
+      font-weight: 700;
+      margin-bottom: 25px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .footer-heading::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 30px;
+      height: 3px;
+      background-color: #ff9900;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: #ff9900;
+      padding-left: 5px;
+    }
+
+    .social-icons span {
+      display: inline-block;
+      width: 45px;
+      height: 45px;
+      background-color: #ffffff;
+      color: #820934;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 45px;
+      margin-right: 10px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+    }
+
+    .social-icons span:hover {
+      background-color: #ff9900;
+      transform: scale(1.25);
+    }
+
+    .social-icons span i {
+      color: rgb(0, 0, 0);
+    }
+
+    .contact-support-btn {
+      border-radius: 8px;
+      padding: 10px 25px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .contact-support-btn:hover {
+      background-color: #C2185B;
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.8rem;
+      color: #cacaca;
+    }
+
+    .legal-links a {
+      color: #666;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .heart {
+      color: #C2185B;
+    }
+
+
+    .chat-fab {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #C2185B;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      z-index: 1000;
+    }
+  </style>
+</head>
+
+<nav class="navbar navbar-expand-lg p-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><img src="../IMAGES/log.png" alt="logo" height="45px">
+      ORIGAMIX
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav m-auto text-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Tutorials</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="animal.html">Animals</a></li>
+            <li><a class="dropdown-item" href="bird.html">Flowers</a></li>
+            <li><a class="dropdown-item" href="flower.html">Birds</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="gallary.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="servicepage.html">Service</a></li>
+      </ul>
+      <div class="nav-btn mb-4 mt-lg-0 text-center">
+        <a class="btn btn-login" href="Login.html">Log In</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<body>
+
+  <div class="container my-5">
+    <h1 class="faq-title text-center mb-5"> Origamix - Frequently Asked Questions (FAQs)</h1>
+
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item rounded-pill">
+        <h2 class="accordion-header rounded-pill  mt-5">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q1">
+            What Is Origami?
+          </button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill mt-4">
+            Origami is the traditional Japanese art of folding paper into various shapes and figures, such as animals,
+            flowers, or everyday objects, using only folds and creases, without cutting, gluing, or marking the paper.
+            It combines creativity, patience, and precision to transform a simple sheet of paper into intricate designs.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item rounded-pill">
+        <h2 class="accordion-header rounded-pill mt-4">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q2">
+            What Is the Easiest Origami to Start With?
+          </button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill mt-4">
+            The easiest origami to start with is usually a paper crane, paper boat, or paper airplane, because they
+            require only simple folds and are a great way to practice basic origami techniques.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item rounded-pill ">
+        <h2 class="accordion-header rounded-pill mt-4">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q3">
+            What Paper Should I Use for Easy Origami?
+          </button>
+        </h2>
+        <div id="q3" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill">
+            For beginners, it's best to use thin, square origami paper. This type of paper is easy to fold, holds
+            creases well, and comes in many colors and patterns. You can also use regular printer paper cut into a
+            square, but avoid thick or stiff paper, as it’s harder to fold neatly.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item rounded-pill">
+        <h2 class="accordion-header rounded-pill mt-4">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q4">
+            How Long Does an Easy Origami Model Take?
+          </button>
+        </h2>
+        <div id="q4" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill">
+            Easy origami models typically take anywhere from 2 to 15 minutes to complete. Simple designs like paper
+            boats or paper airplanes can be folded in just a few minutes, while slightly more detailed beginner models,
+            like a paper crane, may take a bit longer as you practice making precise folds.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item rounded-pill">
+        <h2 class="accordion-header rounded-pill mt-4">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q5">
+            Can Children Fold Easy Origami?
+          </button>
+        </h2>
+        <div id="q5" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill">
+            Yes, children can fold easy origami. Simple designs like paper boats, airplanes, or hats are perfect for
+            kids, helping them develop fine motor skills, concentration, and creativity.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item rounded-pill">
+        <h2 class="accordion-header rounded-pill mt-4">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q6">
+            What Are the Benefits of Folding Origami?
+          </button>
+        </h2>
+        <div id="q6" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill">
+            Folding origami has many benefits. It improves hand-eye coordination, concentration, patience, and
+            creativity. It also helps reduce stress, enhances problem-solving skills, and can be a fun, relaxing hobby
+            for people of all ages.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item rounded-pill">
+        <h2 class="accordion-header rounded-pill mt-4">
+          <button class="accordion-button collapsed rounded-pill" data-bs-toggle="collapse" data-bs-target="#q7">
+            Do I Need Special Tools for Simple Origami?
+          </button>
+        </h2>
+        <div id="q7" class="accordion-collapse collapse rounded-pill">
+          <div class="accordion-body rounded-pill">
+            No, you don't need special tools for simple origami. All you need is a sheet of paper. Beginners can fold
+            basic models like boats, airplanes, or hats using just their hands.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-logo mb-4">
+            <span class="logo-box">O</span><span class="logo-text">ORIGAMIx</span>
+          </div>
+          <p class="footer-desc">Dedicated to preserving and promoting the ancient art of paper folding.</p>
+          <div class="social-icons">
+            <span><a href="https://share.google/XD0HUlwuBZHDuuYnE"><i
+                  class="fab fa-facebook-f text-dark"></i></a></span>
+            <span><a href="https://share.google/eRIwciMGtU7xQbd63"><i class="fab fa-instagram text-dark"></i></a></span>
+            <span><a href="https://share.google/swlYE6202n0jFDOUk"><i class="fab fa-youtube text-dark"></i></a></span>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-heading">Explore</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallary.html">Gallery</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="servicepage.html">Service</a></li>
+            <li><a href="FAQs.html ">FAQs</a></li>
+
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-heading">Get in Touch</h5>
+          <div class="contact-info text-light">
+            <p><i class="bi bi-geo-alt-fill text-warning"></i> Karachi, Pakistan</p>
+            <p><i class="bi bi-envelope-fill text-warning"></i> Origami@gmail.com</p>
+            <p><i class="bi bi-telephone-fill text-warning"></i> +92 xxx xxxxxxx</p>
+            
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <h5 class="footer-heading">Tutorials QR</h5>
+          <div class="qr_code">
+            <img src="../IMAGES/PAPER CRAFT (1).jpg" alt="YouTube QR" class="img-fluid">
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom mt-5 text-center pt-3 border-top border-secondary">
+        <p>© 2026 Origami World | Made for Creative Minds.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

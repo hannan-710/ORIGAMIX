@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Origamix | Sign Up Register Account</title>
+    <link rel="icon" type="image/png" href="../IMAGES/log.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .login-heading {
+            text-align: center;
+            color: #C2185B;
+            font-size: 30px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .link {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 17px;
+            color: #FF9900;
+        }
+
+        .link a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link a:hover {
+            text-decoration: underline;
+        }
+
+        form {
+            color: #ffcd27;
+            background-color: transparent;
+            width: 435px;
+            padding: 29px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgb(0, 0, 0);
+            z-index: 1;
+        }
+
+        label {
+            margin-top: 10px;
+            display: block;
+        }
+
+        input {
+            color: #ffffff;
+            width: 95%;
+            padding: 9px;
+            margin-bottom: 10px;
+            background: transparent;
+        }
+
+        .password-container {
+            position: relative;
+        }
+
+        .eye-icon {
+            color: #C2185B;
+            position: absolute;
+            right: 5px;
+            top: 43%;
+            transform: translateY(-50%);
+            cursor: pointer;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #C2185B;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        #mainmessage,
+        #passmessage,
+        #confirmpassmessage {
+            color: red;
+            font-size: 15px;
+        }
+
+        small {
+            color: #FF9900;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <video autoplay muted loop class="bg-video">
+        <source src="../IMAGES/origami.video.mp4" type="video/mp4">
+    </video>
+
+    <form onsubmit="register(event)">
+        <h3 class="login-heading">Sign up</h3>
+
+        <div id="mainmessage"></div>
+
+        <label for="username">Username</label>
+        <input type="text" id="username" required>
+
+        <label for="myemail">Email</label>
+        <input type="email" id="myemail" required>
+
+        <label for="password">Password</label>
+        <div class="password-container">
+            <input type="password" id="password" required>
+            <span class="eye-icon" onclick="togglePass('password',this)">
+                <i class="fa fa-eye"></i>
+            </span>
+        </div>
+        <div id="passmessage"></div>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="password-container">
+            <input type="password" id="confirmPassword" required>
+            <span class="eye-icon" onclick="togglePass('confirmPassword',this)">
+                <i class="fa fa-eye"></i>
+            </span>
+        </div>
+        <div id="confirmpassmessage"></div>
+
+        <button type="submit">Sign up</button>
+
+        <div class="link">
+            <a href="Login.html">Log In</a>
+        </div>
+    </form>
+
+    <script>
+
+        function togglePass(id, el) {
+            let input = document.getElementById(id);
+            let icon = el.querySelector("i");
+            if (input.type === "password") {
+                input.type = "text";
+                icon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                input.type = "password";
+                icon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+
+
+        function register(e) {
+            e.preventDefault();
+
+            let username = document.getElementById("username").value.trim();
+            let email = document.getElementById("myemail").value.trim().toLowerCase(); // lowercase
+            let password = document.getElementById("password").value.trim();
+            let confirm = document.getElementById("confirmPassword").value.trim();
+
+            let main = document.getElementById("mainmessage");
+            let passmsg = document.getElementById("passmessage");
+            let confmsg = document.getElementById("confirmpassmessage");
+
+            main.textContent = "";
+            passmsg.textContent = "";
+            confmsg.textContent = "";
+
+
+            if (!username || !email || !password || !confirm) {
+                main.textContent = "Fill all fields!";
+                return;
+            }
+
+
+            if (username.length < 3) {
+                main.textContent = "Username must be at least 3 characters";
+                return;
+            }
+
+
+            if (password.length < 8) {
+                passmsg.textContent = "Password must be at least 8 characters";
+                return;
+            }
+
+
+            if (!/(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])/.test(password)) {
+                passmsg.textContent = "Password must include upper, lower, number & special character";
+                return;
+            }
+
+
+            if (password !== confirm) {
+                confmsg.textContent = "Passwords do not match";
+                return;
+            }
+
+
+            let users = JSON.parse(localStorage.getItem("Safi_Form")) || [];
+            if (users.some(u => u.email === email)) {
+                main.textContent = "Email already registered!";
+                return;
+            }
+
+            let newUser = { username, email, password };
+            users.push(newUser);
+            localStorage.setItem("Safi_Form", JSON.stringify(users));
+
+            sessionStorage.setItem("currentUser", JSON.stringify(newUser));
+
+            main.style.color = "green";
+            main.textContent = "Registration Successful!";
+
+            document.querySelector("form").reset();
+        }
+    </script>
+
+</body>
+
+</html>

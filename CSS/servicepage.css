@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+
+    min-height: 100vh;
+    background: #c2185ce4;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0; 
+}
+
+.container {
+    width: 85%; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px;
+    margin-bottom: 40px;
+    font-family: 'Fredoka', cursive;
+}
+
+.container .services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.container .services .cards {
+    width: 330px;
+    text-align: center;
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 20px; 
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+.container .services .cards:hover {
+    background: #FF9900;
+    transform: translateY(-10px);
+}
+
+.container .services .cards .contents {
+    transition: 0.3s ease;
+}
+
+
+.container .services .cards .contents .icon {
+    padding-bottom: 15px;
+    color: #C2185B; 
+    transition: 0.3s;
+}
+
+.container .services .cards .contents .icon i {
+    font-size: 45px;
+}
+
+
+.container .services .cards .contents .title {
+    padding: 10px 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333; 
+    transition: 0.3s;
+}
+
+.container .services .cards .contents p {
+    color: #666; 
+    font-size: 14px;
+    line-height: 1.6;
+    transition: 0.3s;
+}
+
+.container .services .cards:hover .contents .title,
+.container .services .cards:hover .contents p,
+.container .services .cards:hover .contents .icon {
+    color: white;
+}
+
+.container .services .cards:hover .contents {
+    transform: scale(1.02);
+}

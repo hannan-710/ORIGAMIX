@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Origamix | Welcome To Origamix</title>
+
+    <link rel="icon" type="image/png" href="../IMAGES/log.png">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+</head>
+<style>
+    body {
+        font-family: 'inter' sans-serif;
+        background-color: #C2185B;
+
+
+
+    }
+
+    .navbar-expand-lg {
+        background-color: #C2185B;
+        color: #ffffff;
+        box-shadow: #820934 0px 0px 9px 4px;
+    }
+
+    .nav-link {
+        color: #ffffff;
+        font-size: 15px;
+        position: relative;
+
+        margin-left: 0;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+
+    @media (min-width: 992px) {
+        .nav-link {
+            margin-left: 40px;
+        }
+    }
+
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        height: 2px;
+        left: 0;
+        bottom: 0;
+        width: 0%;
+        background-color: #ff9900;
+        transition: width 0.4s;
+    }
+
+    .nav-link:hover::after {
+        width: 100%;
+    }
+
+    .nav-link:hover {
+        color: #ff9900;
+    }
+
+    .navbar-brand {
+        color: #ffffff;
+        letter-spacing: 5px;
+        font-weight: 600;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    .navbar-brand:hover {
+        color: #eaeaea;
+    }
+
+
+    .btn-login {
+        background-color: #C2185B;
+        color: #ffffff;
+        border-radius: 8px;
+        padding: 3px 80px;
+        font-weight: 500;
+        text-decoration: none;
+        display: inline-block;
+        outline: 1px solid white;
+
+    }
+
+    @media (min-width: 992px) {
+        .btn-login {
+            position: absolute;
+            right: 15px;
+            padding: 5px 15px;
+
+
+        }
+    }
+
+    .btn-login:hover {
+        background-color: white;
+        color: #C2185B;
+        outline: 2px solid #C2185B;
+    }
+
+
+    .section-card {
+        box-shadow: 0 8px 15px whitesmoke;
+    }
+
+    .team-member {
+        font-family: cursive;
+
+    }
+
+    .team-member-card {
+        transition: 0.5s ease;
+        box-shadow: 0 3px 10px #8b8b8b;
+        background-color: #ffffff;
+
+
+    }
+
+    .team-member-card p {
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(77, 77, 77);
+    }
+
+
+
+    .team-member-card:hover {
+        transform: translateY(1.1);
+        box-shadow: 0 8px 15px #C2185B;
+        background-color: #c2185c22;
+
+    }
+
+    .team-img {
+        border-radius: 50%;
+        height: 120px;
+        width: 120px;
+        object-fit: cover;
+    }
+
+    .team-member-card h5 {
+
+        color: #C2185B;
+    }
+
+    .heading {
+        font-family: cursive;
+    }
+
+    .image1 {
+        height: 330px;
+        width: 500px;
+    }
+
+    .image2 {
+        height: 350px;
+        width: 500px;
+    }
+
+    .image1 {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        transition: 0.5s ease;
+    }
+
+    .image1:hover {
+        transform: scale(1.1);
+    }
+
+    .image2 {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        transition: 0.5s ease;
+    }
+
+    .image2:hover {
+        transform: scale(1.1);
+    }
+
+    .main-footer {
+        background-color: #C2185B;
+
+        color: #ffffff;
+        padding: 80px 0 30px 0;
+        font-family: sans-serif;
+    }
+
+    .logo-box {
+        background-color: #d48309;
+        padding: 5px 12px;
+        border-radius: 8px;
+        font-weight: 800;
+        margin-right: 10px;
+    }
+
+    .logo-text {
+        font-weight: 800;
+        letter-spacing: 2px;
+        font-size: 1.5rem;
+    }
+
+    .footer-desc {
+        color: #a0a0a0;
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+
+    .footer-heading {
+        font-weight: 700;
+        margin-bottom: 25px;
+        position: relative;
+        padding-bottom: 10px;
+    }
+
+    .footer-heading::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 30px;
+        height: 3px;
+        background-color: #ff9900;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 12px;
+    }
+
+    .footer-links a {
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: 0.3s;
+    }
+
+    .footer-links a:hover {
+        color: #ff9900;
+        padding-left: 5px;
+    }
+
+    .social-icons span {
+        display: inline-block;
+        width: 45px;
+        height: 45px;
+        background-color: #ffffff;
+        color: #820934;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 45px;
+        margin-right: 10px;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: 0.3s ease-in-out;
+    }
+
+    .social-icons span:hover {
+        background-color: #ff9900;
+        transform: scale(1.25);
+    }
+
+    .social-icons span i {
+        color: rgb(0, 0, 0);
+    }
+
+    .contact-support-btn {
+        border-radius: 8px;
+        padding: 10px 25px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .contact-support-btn:hover {
+        background-color: #C2185B;
+        color: #ffffff;
+    }
+
+    .footer-bottom {
+        margin-top: 60px;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        font-size: 0.8rem;
+        color: #cacaca;
+    }
+
+    .legal-links a {
+        color: #666;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+
+    .heart {
+        color: #C2185B;
+    }
+
+
+    .chat-fab {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #C2185B;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.5rem;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        cursor: pointer;
+        z-index: 1000;
+    }
+</style>
+
+
+
+<body>
+    <header>
+
+        <nav class="navbar text-light navbar-expand-lg p-2">
+            <div class="container-fluid">
+                <a class="navbar-brand text-light" href="index.html"><img src="../IMAGES/log.png" alt="logo"
+                        height="50px">
+                    ORIGAMI</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav m-auto text-center">
+                        <li class="nav-item"><a class="nav-link text-light" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="aboutus.html">About us</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="gallary.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" href="servicepage.html">Service</a></li>
+                    </ul>
+                    <div class="nav-btn mb-4 mt-lg-0 text-center text-secondary ">
+                        <a class="btn btn-login " href="Login.html">Log In</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+
+<main class="container py-5">
+    <h1 class="text-center display-4 fw-bold mb-5 text-light heading">Welcome To Origamix</h1>
+    <section class="section-card bg-white mb-5 rounded-5 p-5">
+        <div class="row align-items-center">
+            <div class="col-md-7">
+                <h2 class="fw-bold mb-3">About Us</h2>
+                <p class="lead text-dark">Welcome to ORIGAMIX
+
+                    This website is all about origami—the art of turning a simple piece of paper into something
+                    creative and meaningful. Origami is more than just folding paper; it’s a way to relax, be
+                    patient, and express creativity.
+
+                    [ORIGAMIX] was created for people who are curious about origami, whether you’re a beginner
+                    learning your first fold or someone who already loves making paper creations. Here you’ll find
+                    easy-to-follow instructions, tips, and inspiration to help you improve your skills and have fun
+                    while folding.
+
+                    Our goal is to make origami simple, enjoyable, and accessible to everyone. All you need is
+                    paper, a little time, and imagination.
+
+                </p>
+                <p class="text-muted">Thanks for visiting, and happy folding.</p>
+            </div>
+            <div class="col-md-5">
+                <img src="../IMAGES/origamiaboutus.jpg" class="img-fluid rounded-4 image1" alt="our mission image">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-card bg-white rounded-5 mb-5 p-5">
+        <div class="row align-items-center flex-md-row-reverse">
+            <div class="col-md-7">
+                <h2 class="fw-bold mb-3">What We Stand For</h2>
+                <p class="lead text-dark">At ORIGAMIX, we stand for creativity, patience, and learning through
+                    hands-on experience.
+                    Origami teaches us that even something simple, like a sheet of paper, can become something
+                    amazing with time and care. We believe:
+                <UL class="lead text-dark">
+                    <LI>Creativity should be accessible to everyone, no matter their age or skill level.</LI>
+                    <LI>Learning should be enjoyable, not stressful or confusing.</LI>
+                    <LI>Patience and focus matter, both in origami and in everyday life.</LI>
+                    <LI>Mistakes are part of the process and help us improve.</LI>
+                </UL>
+                </p>
+                <P class="lead text-muted">We aim to create a welcoming space where people feel encouraged to try,
+                    experiment, and grow. Our content is designed to inspire confidence, curiosity, and a love for
+                    origami.</P>
+            </div>
+            <div class="col-md-5">
+                <img src="../IMAGES/origami2.jpg" class=" img-fluid rounded-4 image2" alt="">
+            </div>
+        </div>
+
+        <section class="section-card bg-white rounded-5 p-5">
+            <h2 class="fw-bold text-center mb-5 team-member">Meet Our Team</h2>
+            <div class="row g-4 text-center d-flex justify-content-center">
+
+                <div class="col-md-4">
+                    <div class="team-member-card p-4 rounded-4 h-100">
+                        <img src="../IMAGES/user.jpg" class="team-img mb-3" alt="Mr. Hannan">
+                        <h4 class="fw-bold mb-3">Mr. Hannan</h4>
+                        <p><b>Web Architecture & UI Components-</b> Developed the core framework, including the Navbar,
+                            Footer, and interactive Modals for a seamless user interface</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="team-member-card p-4 rounded-4 h-100">
+                        <img src="../IMAGES/user.jpg" class="team-img mb-3" alt="Mr. Shilok">
+                        <h4 class="fw-bold mb-3">Mr. Shilok</h4>
+                        <p><b>Content Strategy & Layout-</b> Expertly designed the About and Service sections, focusing
+                            on
+                            clear communication and professional page structure</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="team-member-card p-4 rounded-4 h-100">
+                        <img src="../IMAGES/user.jpg" class="team-img mb-3" alt="Mr. Safiullah">
+                        <h4 class="fw-bold mb-3">Mr. Safiullah</h4>
+                        <p><b>Security & User Authentication-</b> Specialized in building secure Login and Signup
+                            systems to
+                            protect user data and enhance site accessibility</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="team-member-card p-4 rounded-4 h-100">
+                        <img src="../IMAGES/user.jpg" class="team-img mb-3" alt="Mr. Affan">
+                        <h4 class="fw-bold mb-3">Mr. Affan</h4>
+                        <p><b>Interaction & Support Systems-</b> Crafted the Contact portal and feedback loops to ensure
+                            effective communication between the team and users</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="team-member-card p-4 rounded-4 h-100">
+                        <img src="../IMAGES/user.jpg" class="team-img mb-3" alt="Mr. Suffiyan">
+                        <h4 class="fw-bold mb-3">Mr. Suffiyan</h4>
+                        <p><b>Media Curation & Visual Gallery-</b> Engineered the project gallery to showcase our
+                            origami
+                            work with high-quality visuals and organized layouts</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+</main>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-logo mb-4">
+                    <span class="logo-box">O</span><span class="logo-text">ORIGAMI</span>
+                </div>
+                <p class="footer-desc">Dedicated to preserving and promoting the ancient art of paper folding.</p><br>
+                <div class="social-icons">
+                    <span><a href="https://share.google/XD0HUlwuBZHDuuYnE"><i
+                                class="fab fa-facebook-f text-dark"></i></a></span>
+                    <span><a href="https://share.google/eRIwciMGtU7xQbd63"><i
+                                class="fab fa-instagram text-dark"></i></a></span>
+                    <span><a href="https://share.google/swlYE6202n0jFDOUk"><i
+                                class="fab fa-youtube text-dark"></i></a></span>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading">Explore</h5><br>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallary.html">Gallery</a></li>
+                    <li><a href="aboutus.html">About us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="servicepage.html">Service</a></li>
+                    <li><a href="FAQs.html">FAQ's</a></li>
+
+
+
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading">Get in Touch</h5><br>
+                <div class="contact-info small text-warning">
+                    <p><i class="bi bi-geo-alt-fill"></i> Karachi, Pakistan</p>
+                    <p><i class="bi bi-envelope-fill"></i> Origami@gmail.com</p>
+                    <p><i class="bi bi-telephone-fill text-warning"></i> +92 xxx xxxxxxx</p>
+
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-heading">Origami Tutorial</h5><br>
+                <div class="container small">
+                    <p><i class="qr_code"></i><img src="../IMAGES/PAPER CRAFT (1).jpg" alt="My Youtube QR"></p>
+
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom mt-5 text-center pt-3 border-top">
+            <p>2025 Origami World | Made for Creative Minds.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+
+</html>
